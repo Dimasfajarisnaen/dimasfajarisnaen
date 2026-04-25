@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chelsea FC | Modern Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        :root {
+            --chelsea-blue: #034694;
+            --chelsea-lion: #DBA111;
+        }
+        body {
+            background-color: #050505;
+            color: white;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at center, #034694 0%, #000 70%);
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 p-6 flex justify-between items-center glass-effect">
+        <img src="https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg" alt="Logo" class="h-12 animate__animated animate__fadeInDown">
+        <div class="space-x-8 hidden md:flex font-bold uppercase tracking-widest text-sm">
+            <a href="#" class="hover:text-blue-500 transition">Home</a>
+            <a href="#" class="hover:text-blue-500 transition">Squad</a>
+            <a href="#" class="hover:text-blue-500 transition">Trophy</a>
+            <a href="#" class="hover:text-blue-500 transition">Shop</a>
+        </div>
+        <button class="bg-[#034694] px-6 py-2 rounded-full font-bold hover:bg-blue-700 transition animate__animated animate__fadeInRight">
+            JOIN MEMBERSHIP
+        </button>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden" 
+         style="background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(3, 70, 148, 0.6)), 
+                url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=2000&auto=format&fit=crop'); 
+                background-size: cover; 
+                background-position: center;">
+
+    <div class="relative z-10 text-center px-4">
+        <h1 class="text-7xl md:text-9xl font-black italic animate__animated animate__zoomIn text-white">
+            BLUE IS THE <span class="text-[#034694]">COLOUR</span>
+        </h1>
+        <p class="mt-4 text-xl md:text-2xl text-gray-300 animate__animated animate__fadeInUp animate__delay-1s">
+            Est. 1905 • Stamford Bridge • London
+        </p>
+        <div class="mt-10 flex gap-4 justify-center animate__animated animate__fadeInUp animate__delay-2s">
+            <button class="border-2 border-white text-white px-8 py-4 font-bold rounded-sm hover:bg-white hover:text-black transition">WATCH HIGHLIGHTS</button>
+            <button class="border-2 border-white text-white px-8 py-4 font-bold rounded-sm hover:bg-white hover:text-black transition">SQUAD LIST</button>
+        </div>
+    </div>
+
+    <div class="absolute bottom-10 right-10 w-64 hidden lg:block floating opacity-20">
+        <img src="https://upload.wikimedia.org/wikipedia/en/c/cc/Chelsea_FC.svg" alt="Badge" class="w-full">
+    </div>
+</section>
+
+
+    <section class="py-24 px-10">
+        <h2 class="text-4xl font-bold mb-16 text-center">LATEST MOMENTS</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="glass-effect rounded-2xl overflow-hidden group cursor-pointer hover:scale-105 transition-transform duration-500">
+                <div class="h-65 bg-gray-800 relative">
+                    <img src="asset/Pahlawan.jpeg" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-16 h-16 bg-[#034694] rounded-full flex items-center justify-center pl-1">
+                            <div class="w-0 h-0 border-t-[10px] border-t-transparent border-l-[18px] border-l-white border-b-[10px] border-b-transparent"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <span class="text-[#034694] font-bold">MATCH RECAP</span>
+                    <h3 class="text-xl font-bold mt-2">Victory at Stamford Bridge</h3>
+                </div>
+            </div>
+
+            <div class="glass-effect rounded-2xl overflow-hidden group cursor-pointer hover:scale-105 transition-transform duration-500">
+                <div class="h-64 bg-gray-800">
+                    <img src="asset/breaking news.jpeg" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition">
+                </div>
+                <div class="p-6">
+                    <span class="text-[#034694] font-bold">BREAKING NEWS</span>
+                    <h3 class="text-xl font-bold mt-2">Chelsea and Strasbourg fans stage Protest Against BLUE CO!!!</h3>
+                </div>
+            </div>
+
+            <div class="glass-effect rounded-2xl overflow-hidden group cursor-pointer hover:scale-105 transition-transform duration-500">
+    <div class="h-64 relative flex items-center justify-center overflow-hidden">
+        
+        <img src="asset/Obi mikel podcast.jpeg" 
+             alt="Podcast Background" 
+             class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+        
+        <div class="absolute inset-0 bg-gradient-to-br from-[#034694]/80 to-black/60 z-10"></div>
+
+        <div class="flex gap-1 items-end h-20 relative z-20">
+            <div class="w-2 bg-white animate-bounce h-12"></div>
+            <div class="w-2 bg-white animate-bounce h-20" style="animation-delay: 0.2s"></div>
+            <div class="w-2 bg-white animate-bounce h-16" style="animation-delay: 0.4s"></div>
+            <div class="w-2 bg-white animate-bounce h-24" style="animation-delay: 0.1s"></div>
+            <div class="w-2 bg-white animate-bounce h-14" style="animation-delay: 0.3s"></div>
+        </div>
+    </div>
+
+    <div class="p-6">
+        <span class="text-[#034694] font-bold">PODCAST</span>
+        <h3 class="text-xl font-bold mt-2"> Jhon Obi Mikel Inside The Bridge: Ep. 42</h3>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <section class="py-24 px-10 bg-[#050505]">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-[#034694] font-bold tracking-widest uppercase mb-2 text-sm">First Team</h2>
+                <h3 class="text-5xl font-black italic">SQUAD LIST</h3>
+            </div>
+            <a href="#" class="text-gray-400 hover:text-white transition hidden md:block border-b border-gray-700 pb-1">View Full Squad</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <div class="group relative h-[450px] overflow-hidden rounded-2xl glass-effect cursor-pointer">
+                <span class="absolute top-4 left-4 text-8xl font-black text-white opacity-5 group-hover:opacity-10 transition-opacity">20</span>
+                
+                <div class="absolute bottom-0 left-0 w-full h-full flex items-end justify-center overflow-hidden">
+                    <img src="asset/cold Palmer.jpeg" 
+                         alt="Cole Palmer" 
+                         class="w-full h-full object-cover transform translate-y-0 group-hover:translate-y-0 transition-transform duration-500">
+                </div>
+
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+                
+                <div class="absolute bottom-0 p-6 w-full">
+                    <h4 class="text-3xl font-black uppercase leading-tight text-white drop-shadow-lg">Cole <br><span class="text-[#034694]">Palmer</span></h4>
+                    
+                    <div class="mt-4 flex gap-4 opacity-0 group-hover:opacity-100 transform translate-y-5 group-hover:translate-y-0 transition-all duration-500">
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Goals</p>
+                            <p class="font-bold">20+</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Assists</p>
+                            <p class="font-bold">10+</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Pos</p>
+                            <p class="font-bold uppercase text-xs">AM / RW</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative h-[450px] overflow-hidden rounded-2xl glass-effect cursor-pointer">
+                <span class="absolute top-4 left-4 text-8xl font-black text-white opacity-5 group-hover:opacity-10 transition-opacity">8</span>
+                <div class="absolute bottom-0 left-0 w-full h-full flex items-end justify-center overflow-hidden">
+                    <img src="asset/enzo.jpeg" alt="Enzo Fernandez" class="w-full h-full object-cover transform translate-y-0group-hover:translate-y-0 transition-transform duration-500">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+                <div class="absolute bottom-0 p-6 w-full">
+                     <h4 class="text-3xl font-black uppercase leading-tight text-white drop-shadow-lg">Enzo <br><span class="text-[#034694]">Fernandez</span></h4>
+                    <div class="mt-4 flex gap-4 opacity-0 group-hover:opacity-100 transform translate-y-5 group-hover:translate-y-0 transition-all duration-500">
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Pass%</p>
+                            <p class="font-bold">89%</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Goals</p>
+                            <p class="font-bold">25+</p>
+                        </div>
+                         <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Assist</p>
+                            <p class="font-bold">15+</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Pos</p>
+                            <p class="font-bold uppercase text-xs">CM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative h-[450px] overflow-hidden rounded-2xl glass-effect cursor-pointer">
+                <span class="absolute top-4 left-4 text-8xl font-black text-white opacity-5 group-hover:opacity-10 transition-opacity">24</span>
+                <div class="absolute bottom-0 left-0 w-full h-full flex items-end justify-center overflow-hidden">
+                    <img src="asset/reeace james.jpeg" alt="Reece James" class="w-full h-full object-cover transform translate-y-0 group-hover:translate-y-0 transition-transform duration-500">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+                <div class="absolute bottom-0 p-6 w-full">
+                    <h4 class="text-3xl font-black uppercase leading-tight text-white drop-shadow-lg">Reeace <br><span class="text-[#034694]">James</span></h4>
+                    <div class="mt-4 flex gap-4 opacity-0 group-hover:opacity-100 transform translate-y-5 group-hover:translate-y-0 transition-all duration-500">
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Teckles</p>
+                            <p class="font-bold">47+</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Goals</p>
+                            <p class="font-bold">10+</p>
+                        </div>
+                         <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Block</p>
+                            <p class="font-bold">10+</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Pos</p>
+                            <p class="font-bold uppercase text-xs">RB</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group relative h-[450px] overflow-hidden rounded-2xl glass-effect cursor-pointer">
+                <span class="absolute top-4 left-4 text-8xl font-black text-white opacity-5 group-hover:opacity-10 transition-opacity">25</span>
+                <div class="absolute bottom-0 left-0 w-full h-full flex items-end justify-center overflow-hidden">
+                    <img src="asset/moisés caicedo 💙.jpeg" alt="Moises Caicedo" class="w-full h-full object-cover transform translate-y-0 group-hover:translate-y-0 transition-transform duration-500">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+                <div class="absolute bottom-0 p-6 w-full">
+                    <h4 class="text-3xl font-black uppercase leading-tight text-white drop-shadow-lg">Moises <br><span class="text-[#034694]">Caicedo</span></h4>
+                    <div class="mt-4 flex gap-4 opacity-0 group-hover:opacity-100 transform translate-y-5 group-hover:translate-y-0 transition-all duration-500">
+                    <div class="text-center">
+                    <p class="text-xs text-gray-400">Teckles</p>
+                            <p class="font-bold">100+</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Duels</p>
+                            <p class="font-bold">55%</p>
+                        </div>
+                         <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Block</p>
+                            <p class="font-bold">15+</p>
+                        </div>
+                        <div class="w-[1px] h-8 bg-gray-700"></div>
+                        <div class="text-center">
+                            <p class="text-xs text-gray-400">Pos</p>
+                            <p class="font-bold uppercase text-xs">CDM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="py-24 relative overflow-hidden bg-[#050505]">
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-600/20 rounded-full blur-[150px] pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-white/5 rounded-full blur-[150px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="flex justify-between items-end mb-12">
+            <div>
+                <h2 class="text-[#DBA111] font-bold tracking-[0.3em] uppercase mb-2 text-sm">Our Legacy</h2>
+                <h3 class="text-5xl font-black italic text-white">THE TROPHY ROOM</h3>
+            </div>
+            <div class="hidden md:flex gap-2 text-gray-500 text-xs uppercase tracking-widest">
+                <span>Scroll to explore</span>
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </div>
+        </div>
+
+        <div class="flex overflow-x-auto gap-6 pb-12 hide-scrollbar snap-x snap-mandatory">
+            
+            <div class="min-w-[300px] md:min-w-[350px] snap-center trophy-card rounded-3xl p-4 group transition-all duration-500 hover:border-blue-500/50">
+                <div class="h-80 w-full mb-6 relative overflow-hidden rounded-2xl">
+                    <img src="asset/championleuga.jpeg" alt="UCL" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <div class="text-center pb-4">
+                    <h4 class="text-6xl font-black text-white group-hover:text-blue-400 transition-colors">2</h4>
+                    <p class="text-sm tracking-[0.2em] text-gray-400 font-bold uppercase mt-2">UEFA Champions League</p>
+                </div>
+            </div>
+
+            <div class="min-w-[300px] md:min-w-[350px] snap-center trophy-card rounded-3xl p-4 group transition-all duration-500 hover:border-blue-500/50">
+                <div class="h-80 w-full mb-6 relative overflow-hidden rounded-2xl">
+                    <img src="asset/epl.jpeg" alt="EPL" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <div class="text-center pb-4">
+                    <h4 class="text-6xl font-black text-white group-hover:text-blue-400 transition-colors">6</h4>
+                    <p class="text-sm tracking-[0.2em] text-gray-400 font-bold uppercase mt-2">Premier League</p>
+                </div>
+            </div>
+
+             <div class="min-w-[300px] md:min-w-[350px] snap-center trophy-card rounded-3xl p-4 group transition-all duration-500 hover:border-blue-500/50">
+                <div class="h-80 w-full mb-6 relative overflow-hidden rounded-2xl">
+                    <img src="asset/cwc.jpeg" alt="CWC" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <div class="text-center pb-4">
+                    <h4 class="text-6xl font-black text-white group-hover:text-blue-400 transition-colors">1</h4>
+                    <p class="text-sm tracking-[0.2em] text-gray-400 font-bold uppercase mt-2">CLUB WORLD CUP</p>
+                </div>
+            </div>
+
+             <div class="min-w-[300px] md:min-w-[350px] snap-center trophy-card rounded-3xl p-4 group transition-all duration-500 hover:border-blue-500/50">
+                <div class="h-80 w-full mb-6 relative overflow-hidden rounded-2xl">
+                    <img src="asset/" alt="UEL" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                </div>
+                <div class="text-center pb-4">
+                    <h4 class="text-6xl font-black text-white group-hover:text-blue-400 transition-colors">2</h4>
+                    <p class="text-sm tracking-[0.2em] text-gray-400 font-bold uppercase mt-2">Uefa Europa League</p>
+                </div>
+            </div>
+
+        <div class="mt-12 text-center">
+            <button class="group relative px-12 py-4 overflow-hidden rounded-full border border-blue-500/30 text-white font-bold tracking-widest transition-all hover:border-blue-400">
+                <span class="relative z-10">EXPLORE CLUB HISTORY</span>
+                <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-blue-900 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+            </button>
+        </div>
+    </div>
+</section>
+<div class="bg-[#034694] py-4 overflow-hidden border-y border-blue-400/30">
+    <div class="flex items-center space-x-12 animate-marquee whitespace-nowrap">
+        <span class="text-white font-black tracking-tighter italic">NEXT MATCH FA CUP SEMI FINALS : CHELSEA VS LEEDS UNITED - WEMBLEY STADIUM - 14:00 GMT</span>
+        <span class="text-blue-300 font-bold">•</span>
+        <span class="text-white font-black tracking-tighter italic">NEXT MATCH EPL : CHELSEA VS NOTTINGHAM FOREST - STAMFORD BRIDGE - 14:00 GMT</span>
+        <span class="text-blue-300 font-bold">•</span>
+        <span class="text-white font-black tracking-tighter italic">NEXT MATCH EPL : CHELSEA VS LIVERPOOL - STAMFORD BRIDGE - 11:00 GMT</span>
+        <span class="text-white font-black tracking-tighter italic">NEXT MATCH EPL : CHELSEA VS TOTTENHAM HOTSPUR - STAMFORD BRIDGE - 11:00 GMT</span>
+        <span class="text-white font-black tracking-tighter italic">NEXT MATCH EPL : CHELSEA VS SUNDERLAND - STAMFORD BRIDGE - 14:00 GMT</span>
+    </div>
+</div>
+
+<section class="py-24 px-10 bg-white text-black">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+        <div class="flex-1">
+            <h2 class="text-blue-700 font-bold tracking-widest uppercase mb-4">Official Store</h2>
+            <h3 class="text-6xl font-black italic leading-none mb-8">WEAR THE <br>PRIDE.</h3>
+            <p class="text-gray-600 text-lg mb-8">Dapatkan Jersey Home 2025/26 terbaru.
+                Didesain untuk performa tinggi dan gaya modern London.</p>
+            <button class="bg-black text-white px-10 py-4 font-bold rounded-full hover:bg-[#034694] transition-all transform hover:-translate-y-1">
+                SHOP COLLECTION
+            </button>
+        </div>
+        
+        <div class="flex-1 relative">
+            <div class="absolute inset-0 bg-blue-100 rounded-full blur-3xl opacity-50"></div>
+            <img src="asset/Jersey auto glas.jpeg" 
+                 alt="Chelsea Kit" 
+                 class="relative z-10 w-full h-auto drop-shadow-2xl transform rotate-12 hover:rotate-0 transition-transform duration-700">
+        </div>
+    </div>
+</section>
+
+<style>
+    @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+        display: flex;
+        animation: marquee 20s linear infinite;
+        width: 200%;
+    }
+</style>
+
+
+<style>
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .trophy-card {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(3, 70, 148, 0.2) 100%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+    }
+    
+    /* Mengunci rasio kartu agar semua seragam */
+    .trophy-image-container {
+        width: 100%;
+        aspect-ratio: 4 / 5; /* Ini akan membuat kotak vertikal yang konsisten */
+        overflow: hidden;
+        border-radius: 1rem; /* Biar ujung foto melengkung rapi sesuai kartu */
+    }
+
+    .trophy-image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;   /* Ini kuncinya: Foto akan otomatis memenuhi kotak tanpa gepeng */
+        object-position: center; /* Memastikan bagian tengah foto tetap terlihat */
+    }
+
+</style>
+
+    <footer class="py-12 border-t border-gray-800 text-center text-gray-500">
+        <p>© 2026 Chelsea Football Club. Always Blue.</p>
+    </footer>
+
+</body>
+</html>
